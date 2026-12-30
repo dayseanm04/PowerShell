@@ -18,3 +18,4 @@ cd PowerShell/cmdshiftlearn
 ```
 
 ## Author
+Daysean Mensah, IT student at New York City College of Technology (Networking and Security)
