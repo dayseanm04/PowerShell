@@ -13,6 +13,5 @@ Each script has the lab instructions in a comment at the top, followed by my sol
 ```powershell
 cd Desktop
 git clone https://github.com/dayseanm04/PowerShell.git
-cd PowerShell
-
+cd PowerShell/cmdshiftlearn
 ```
