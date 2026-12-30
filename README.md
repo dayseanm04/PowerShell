@@ -9,3 +9,6 @@ This is where I document my PowerShell work: lab exercises, scripts, and project
 Each script has the lab instructions in a comment at the top, followed by my solution and notes.
 
 ## Running a script
+
+```powershell
+```
