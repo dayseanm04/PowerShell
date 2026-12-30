@@ -16,3 +16,6 @@ git clone https://github.com/dayseanm04/PowerShell.git
 cd PowerShell/cmdshiftlearn
 ./01-Lab-List-Running-Processes.ps1                                               # ./filename
 ```
+
+## Author
+Daysean Mensah, IT student at New York City College of Technology (Networking and Security)
