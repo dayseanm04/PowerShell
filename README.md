@@ -11,8 +11,8 @@ Each script has the lab instructions in a comment at the top, followed by my sol
 ## Running a script
 
 ```powershell
-cd Desktop
+cd Desktop                                                                        # clone it to your desktop so its easier to find it
 git clone https://github.com/dayseanm04/PowerShell.git
 cd PowerShell/cmdshiftlearn
-./01-Lab-List-Running-Processes.ps1                                              ./filename
+./01-Lab-List-Running-Processes.ps1                                               # ./filename
 ```
