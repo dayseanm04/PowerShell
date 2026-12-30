@@ -14,4 +14,5 @@ Each script has the lab instructions in a comment at the top, followed by my sol
 cd Desktop
 git clone https://github.com/dayseanm04/PowerShell.git
 cd PowerShell/cmdshiftlearn
+01-Lab-List-Running-Processes.ps1
 ```
